@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_report_fixed_asset_handover" model="ir.actions.report">
+        <field name="name">Акт видачі ОЗ</field>
+        <field name="model">fixed.asset.assignment</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">fixed_assets.report_asset_handover</field>
+        <field name="report_file">fixed_assets.report_asset_handover</field>
+        <field name="binding_model_id" ref="model_fixed_asset_assignment"/>
+        <field name="binding_type">report</field>
+        <field name="print_report_name">'Акт видачі ОЗ %s' % (object.name).replace('/', '-')</field>
+    </record>
+</odoo>

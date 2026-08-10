@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="fixed_asset_assignment_view_form_inherit_stock" model="ir.ui.view">
+        <field name="name">fixed.asset.assignment.form.inherit.stock</field>
+        <field name="model">fixed.asset.assignment</field>
+        <field name="inherit_id" ref="fixed_assets.fixed_asset_assignment_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[hasclass('oe_title')]" position="before">
+                <div class="oe_button_box" name="button_box">
+                    <button name="action_view_pickings" type="object"
+                            class="oe_stat_button" icon="fa-truck"
+                            invisible="picking_count == 0"
+                            groups="stock.group_stock_user">
+                        <field string="Transfers" name="picking_count" widget="statinfo"/>
+                    </button>
+                </div>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <menuitem id="menu_fixed_assets_root"
+              name="Fixed Assets"
+              sequence="1"
+              groups="base.group_user"/>
+
+    <menuitem id="menu_fixed_asset_equipment"
+              name="Assets"
+              parent="menu_fixed_assets_root"
+              action="action_fixed_asset_equipment"
+              sequence="1"/>
+
+    <menuitem id="menu_fixed_asset_assignment"
+              name="Assignment History"
+              parent="menu_fixed_assets_root"
+              action="action_fixed_asset_assignment"
+              sequence="2"/>
+
+    <menuitem id="menu_fixed_asset_category"
+              name="Asset Categories"
+              parent="menu_fixed_assets_root"
+              action="maintenance.hr_equipment_category_action"
+              sequence="3"
+              groups="maintenance.group_equipment_manager"/>
+
+</odoo>

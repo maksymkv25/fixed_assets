@@ -1,0 +1,195 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* fixed_assets
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: uk_UA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#. module: fixed_assets
+#. odoo-python
+#: code:addons/fixed_assets/models/fixed_asset_assignment.py:0
+msgid "%(equipment)s is currently issued to %(employee)s."
+msgstr "%(equipment)s наразі видано співробітнику %(employee)s."
+
+#. module: fixed_assets
+#. odoo-python
+#: code:addons/fixed_assets/models/maintenance_equipment.py:0
+msgid "%s is not currently issued to anybody."
+msgstr "%s наразі нікому не видано."
+
+#. module: fixed_assets
+#: model_terms:ir.ui.view,arch_db:fixed_assets.fixed_asset_assignment_view_form
+msgid "Asset Assignment"
+msgstr "Видача основного засобу"
+
+#. module: fixed_assets
+#: model:ir.ui.menu,name:fixed_assets.menu_fixed_asset_category
+msgid "Asset Categories"
+msgstr "Категорії ОЗ"
+
+#. module: fixed_assets
+#: model:ir.actions.act_window,name:fixed_assets.action_fixed_asset_equipment
+#: model:ir.ui.menu,name:fixed_assets.menu_fixed_asset_equipment
+msgid "Assets"
+msgstr "Основні засоби"
+
+#. module: fixed_assets
+#: model:ir.model.fields,field_description:fixed_assets.field_maintenance_equipment__assignment_count
+msgid "Assignment Count"
+msgstr "Кількість видач"
+
+#. module: fixed_assets
+#. odoo-python
+#: code:addons/fixed_assets/models/maintenance_equipment.py:0
+#: model:ir.actions.act_window,name:fixed_assets.action_fixed_asset_assignment
+#: model:ir.model.fields,field_description:fixed_assets.field_maintenance_equipment__assignment_ids
+#: model:ir.ui.menu,name:fixed_assets.menu_fixed_asset_assignment
+#: model_terms:ir.ui.view,arch_db:fixed_assets.fixed_asset_assignment_view_search
+#: model_terms:ir.ui.view,arch_db:fixed_assets.fixed_asset_assignment_view_tree
+msgid "Assignment History"
+msgstr "Історія видачі"
+
+#. module: fixed_assets
+#: model_terms:ir.ui.view,arch_db:fixed_assets.maintenance_equipment_view_form_inherit_fixed_assets
+msgid "Assignments"
+msgstr "Видачі"
+
+#. module: fixed_assets
+#: model:ir.model.fields,field_description:fixed_assets.field_maintenance_equipment__current_assignment_id
+msgid "Current Assignment"
+msgstr "Поточна видача"
+
+#. module: fixed_assets
+#: model:ir.model.fields,field_description:fixed_assets.field_fixed_asset_assignment__days_count
+#: model:ir.model.fields,field_description:fixed_assets.field_maintenance_equipment__days_since_issue
+msgid "Days in Use"
+msgstr "Днів у користуванні"
+
+#. module: fixed_assets
+#: model:ir.model.fields.selection,name:fixed_assets.selection__fixed_asset_assignment__state__draft
+msgid "Draft"
+msgstr "Чернетка"
+
+#. module: fixed_assets
+#: model:ir.model.fields,field_description:fixed_assets.field_fixed_asset_assignment__employee_id
+#: model_terms:ir.ui.view,arch_db:fixed_assets.fixed_asset_assignment_view_search
+msgid "Employee"
+msgstr "Співробітник"
+
+#. module: fixed_assets
+#: model:ir.model.fields,field_description:fixed_assets.field_fixed_asset_assignment__equipment_id
+#: model_terms:ir.ui.view,arch_db:fixed_assets.fixed_asset_assignment_view_search
+msgid "Equipment"
+msgstr "Основний засіб"
+
+#. module: fixed_assets
+#: model:ir.model,name:fixed_assets.model_fixed_asset_assignment
+msgid "Fixed Asset Assignment"
+msgstr "Видача основного засобу"
+
+#. module: fixed_assets
+#: model:ir.ui.menu,name:fixed_assets.menu_fixed_assets_root
+msgid "Fixed Assets"
+msgstr "Основні засоби"
+
+#. module: fixed_assets
+#: model_terms:ir.ui.view,arch_db:fixed_assets.fixed_asset_assignment_view_search
+msgid "Group By"
+msgstr "Групувати за"
+
+#. module: fixed_assets
+#: model:ir.model.fields.selection,name:fixed_assets.selection__maintenance_equipment__state__available
+msgid "In Stock"
+msgstr "На складі"
+
+#. module: fixed_assets
+#: model_terms:ir.ui.view,arch_db:fixed_assets.fixed_asset_assignment_view_form
+#: model_terms:ir.ui.view,arch_db:fixed_assets.maintenance_equipment_view_form_inherit_fixed_assets
+msgid "Issue"
+msgstr "Видати"
+
+#. module: fixed_assets
+#. odoo-python
+#: code:addons/fixed_assets/models/maintenance_equipment.py:0
+msgid "Issue Asset"
+msgstr "Видати ОЗ"
+
+#. module: fixed_assets
+#: model:ir.model.fields,field_description:fixed_assets.field_fixed_asset_assignment__date_issued
+msgid "Issue Date"
+msgstr "Дата видачі"
+
+#. module: fixed_assets
+#: model:ir.model.fields.selection,name:fixed_assets.selection__fixed_asset_assignment__state__issued
+#: model:ir.model.fields.selection,name:fixed_assets.selection__maintenance_equipment__state__issued
+#: model_terms:ir.ui.view,arch_db:fixed_assets.fixed_asset_assignment_view_search
+msgid "Issued"
+msgstr "Видано"
+
+#. module: fixed_assets
+#. odoo-python
+#: code:addons/fixed_assets/models/fixed_asset_assignment.py:0
+msgid "Only a draft assignment can be issued."
+msgstr "Видати можна лише видачу в статусі «Чернетка»."
+
+#. module: fixed_assets
+#. odoo-python
+#: code:addons/fixed_assets/models/fixed_asset_assignment.py:0
+msgid "Only an issued assignment can be returned."
+msgstr "Повернути можна лише видану позицію."
+
+#. module: fixed_assets
+#: model:ir.model.fields,field_description:fixed_assets.field_fixed_asset_assignment__name
+#: model_terms:ir.ui.view,arch_db:fixed_assets.fixed_asset_assignment_view_search
+msgid "Reference"
+msgstr "Номер"
+
+#. module: fixed_assets
+#: model_terms:ir.ui.view,arch_db:fixed_assets.fixed_asset_assignment_view_form
+#: model_terms:ir.ui.view,arch_db:fixed_assets.maintenance_equipment_view_form_inherit_fixed_assets
+msgid "Return"
+msgstr "Повернути"
+
+#. module: fixed_assets
+#: model:ir.model.fields,field_description:fixed_assets.field_fixed_asset_assignment__date_returned
+msgid "Return Date"
+msgstr "Дата повернення"
+
+#. module: fixed_assets
+#: model:ir.model.fields.selection,name:fixed_assets.selection__fixed_asset_assignment__state__returned
+#: model_terms:ir.ui.view,arch_db:fixed_assets.fixed_asset_assignment_view_search
+msgid "Returned"
+msgstr "Повернено"
+
+#. module: fixed_assets
+#: model:ir.model.fields,field_description:fixed_assets.field_fixed_asset_assignment__state
+#: model:ir.model.fields,field_description:fixed_assets.field_maintenance_equipment__state
+#: model_terms:ir.ui.view,arch_db:fixed_assets.fixed_asset_assignment_view_search
+msgid "Status"
+msgstr "Статус"
+
+#. module: fixed_assets
+#. odoo-python
+#: code:addons/fixed_assets/models/fixed_asset_assignment.py:0
+msgid "The issue date cannot be in the past."
+msgstr "Дата видачі не може бути в минулому."
+
+#. module: fixed_assets
+#. odoo-python
+#: code:addons/fixed_assets/models/fixed_asset_assignment.py:0
+msgid "The return date cannot be earlier than the issue date."
+msgstr "Дата повернення не може бути раніше за дату видачі."
+
+#. module: fixed_assets
+#: model_terms:ir.ui.view,arch_db:fixed_assets.fixed_asset_assignment_view_kanban
+msgid "days"
+msgstr "дн."

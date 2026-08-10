@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="report_asset_handover">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="doc">
+                <t t-set="company" t-value="doc.equipment_id.company_id"/>
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <div class="text-center mb-4">
+                            <h2>Акт видачі основного засобу</h2>
+                            <h4><span t-field="doc.name"/></h4>
+                        </div>
+
+                        <p>
+                            <strong t-field="company.name"/> передає, а зазначений нижче
+                            співробітник приймає у користування такий основний засіб:
+                        </p>
+
+                        <table class="table table-sm mb-4">
+                            <thead>
+                                <tr>
+                                    <th>Основний засіб</th>
+                                    <th>Категорія</th>
+                                    <th>Модель</th>
+                                    <th>Серійний номер</th>
+                                    <th class="text-end">Вартість</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><span t-field="doc.equipment_id.name"/></td>
+                                    <td><span t-field="doc.equipment_id.category_id.name"/></td>
+                                    <td><span t-field="doc.equipment_id.model"/></td>
+                                    <td><span t-field="doc.equipment_id.serial_no"/></td>
+                                    <td class="text-end">
+                                        <span t-field="doc.equipment_id.cost"
+                                              t-options='{"widget": "monetary", "display_currency": company.currency_id}'/>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <table class="table table-sm table-borderless mb-4">
+                            <tr>
+                                <td style="width: 35%;"><strong>Співробітник</strong></td>
+                                <td><span t-field="doc.employee_id.name"/></td>
+                            </tr>
+                            <tr t-if="doc.employee_id.job_title">
+                                <td><strong>Посада</strong></td>
+                                <td><span t-field="doc.employee_id.job_title"/></td>
+                            </tr>
+                            <tr t-if="doc.employee_id.department_id">
+                                <td><strong>Відділ</strong></td>
+                                <td><span t-field="doc.employee_id.department_id.name"/></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Дата видачі</strong></td>
+                                <td><span t-field="doc.date_issued"/></td>
+                            </tr>
+                            <tr t-if="doc.date_returned">
+                                <td><strong>Дата повернення</strong></td>
+                                <td><span t-field="doc.date_returned"/></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Днів у користуванні</strong></td>
+                                <td><span t-field="doc.days_count"/></td>
+                            </tr>
+                        </table>
+
+                        <p>
+                            Співробітник підтверджує отримання основного засобу в робочому стані
+                            та зобов'язується використовувати його у службових цілях і повернути
+                            на вимогу або при звільненні.
+                        </p>
+
+                        <table class="table table-borderless mt-5">
+                            <tr>
+                                <td style="width: 50%;">
+                                    <div>Видав</div>
+                                    <div style="border-bottom: 1px solid black; height: 40px;"/>
+                                    <div class="text-muted"><small>підпис / ПІБ</small></div>
+                                </td>
+                                <td style="width: 50%;">
+                                    <div>Отримав</div>
+                                    <div style="border-bottom: 1px solid black; height: 40px;"/>
+                                    <div class="text-muted">
+                                        <small><span t-field="doc.employee_id.name"/></small>
+                                    </div>
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+</odoo>

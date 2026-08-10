@@ -1,0 +1,1 @@
+from . import stock_warehouse, hr_employee, maintenance_equipment, stock_picking, fixed_asset_assignment
